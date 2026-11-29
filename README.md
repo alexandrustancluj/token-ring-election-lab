@@ -1,4 +1,4 @@
-# Distributed Systems Lab: Token Ring Leader Election
+# Token Ring Leader Election
 
 ## 1. Objectives
 * Understand how decentralized nodes coordinate to elect a single **leader (coordinator)** without shared memory.
