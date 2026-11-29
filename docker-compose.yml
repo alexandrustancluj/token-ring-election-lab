@@ -1,0 +1,67 @@
+services:
+  node1:
+    build: .
+    container_name: node1
+    environment:
+      - NODE_ID=1
+      - TOTAL_NODES=7
+    networks:
+      - ring_net
+
+  node2:
+    build: .
+    container_name: node2
+    environment:
+      - NODE_ID=2
+      - TOTAL_NODES=7
+    networks:
+      - ring_net
+
+  node3:
+    build: .
+    container_name: node3
+    environment:
+      - NODE_ID=3
+      - TOTAL_NODES=7
+    networks:
+      - ring_net
+
+  node4:
+    build: .
+    container_name: node4
+    environment:
+      - NODE_ID=4
+      - TOTAL_NODES=7
+    networks:
+      - ring_net
+
+  node5:
+    build: .
+    container_name: node5
+    environment:
+      - NODE_ID=5
+      - TOTAL_NODES=7
+    networks:
+      - ring_net
+
+  node6:
+    build: .
+    container_name: node6
+    environment:
+      - NODE_ID=6
+      - TOTAL_NODES=7
+    networks:
+      - ring_net
+
+  node7:
+    build: .
+    container_name: node7
+    environment:
+      - NODE_ID=7
+      - TOTAL_NODES=7
+    networks:
+      - ring_net
+
+networks:
+  ring_net:
+    driver: bridge
