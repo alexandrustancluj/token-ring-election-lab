@@ -1,10 +1,9 @@
 # Distributed Systems Lab: Token Ring Leader Election
 
-## 1. Learning Objectives
-By completing this lab, you will:
+## 1. Objectives
 * Understand how decentralized nodes coordinate to elect a single **leader (coordinator)** without shared memory.
 * Observe how a **virtual ring topology** routes messages dynamically around crashed or stopped nodes.
-* Analyze message complexity, failure detection via heartbeats, and race conditions in distributed systems.
+* Analyze message complexity, failure detection via heartbeats, and race conditions.
 
 ---
 
@@ -79,8 +78,6 @@ Expected output:
 ---
 
 ## 5. Lab Exercises
-
-Complete the following exercises and record your observations and answers.
 
 ### Exercise 1: Cascading Leader Failures & Recovery
 **Goal:** Observe how the ring adapts when multiple high-ID nodes fail simultaneously and later rejoin.
