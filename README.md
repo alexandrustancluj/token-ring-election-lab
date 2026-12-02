@@ -1,7 +1,7 @@
 # Token Ring Leader Election
 
 ## 1. Objectives
-* Understand how decentralized nodes coordinate to elect a single **leader (coordinator)** without shared memory.
+* Understand how decentralized nodes coordinate to elect a single **coordinator** without shared memory.
 * Observe how a **virtual ring topology** routes messages dynamically around crashed or stopped nodes.
 * Analyze message complexity, failure detection via heartbeats, and race conditions.
 
